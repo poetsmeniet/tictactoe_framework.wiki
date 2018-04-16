@@ -1,4 +1,4 @@
 
-![](https://www.geenbs.nl/gif/MinimaxVSMinimax.gif)
+![](https://www.geenbs.nl/gifs/MinimaxVSMinimax.gif)
 
-![](https://www.geenbs.nl/gif/MinimaxVSRandom.gif)
+![](https://www.geenbs.nl/gifs/MinimaxVSRandom.gif)
